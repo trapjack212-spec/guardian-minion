@@ -60,7 +60,7 @@ and read the trace — every step, tool call, decision and approval
 verdict is in `traces/`.
 
 ```bash
-PYTHONPATH=src python -m unittest discover -s tests   # 48 unit tests
+.venv/bin/python -m unittest discover -s tests   # 48 unit tests (venv from ./run.sh)
 ./run.sh --mail 001-meeting                            # a single mail only
 ./run.sh --no-model                                    # rule planner only
 ```
